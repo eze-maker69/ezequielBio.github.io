@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bio de Ezequiel</title>
+
+  <style>
+    /* ---- COLORES Y FUENTE ---- */
+    :root {
+      --violeta: #7a3bff;
+      --violeta-claro: #b08bff;
+      --fondo: #1e1b29;
+      --texto: #f8f5ff;
+      --acento: #ffb84d;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, var(--fondo), #2b2442);
+      color: var(--texto);
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 2rem;
+      animation: fadeInDown 1s ease-out;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: var(--violeta-claro);
+    }
+
+    header p {
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* ---- SECCIONES ---- */
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 1.5rem;
+      box-shadow: 0 0 20px rgba(122, 59, 255, 0.2);
+      animation: fadeInUp 1s ease-out;
+    }
+
+    section h2 {
+      color: var(--acento);
+      margin-bottom: 1rem;
+    }
+
+    a {
+      color: var(--violeta-claro);
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: var(--acento);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    li {
+      padding: 0.5rem 0;
+    }
+
+    /* ---- ANIMACIONES ---- */
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ---- PIE ---- */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    /* ---- BOTÓN ANIMADO ---- */
+    .btn {
+      display: inline-block;
+      background: var(--violeta);
+      color: white;
+      padding: 0.8rem 1.5rem;
+      border-radius: 2rem;
+      margin-top: 1rem;
+      transition: all 0.3s;
+      box-shadow: 0 0 10px var(--violeta);
+    }
+
+    .btn:hover {
+      background: var(--violeta-claro);
+      box-shadow: 0 0 20px var(--violeta-claro);
+      transform: scale(1.05);
+    }
+
+    /* ---- ANIMACIÓN DE FONDO ---- */
+    .burbujas {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .burbuja {
+      position: absolute;
+      bottom: -150px;
+      background: rgba(176, 139, 255, 0.2);
+      border-radius: 50%;
+      animation: subir 12s infinite ease-in;
+    }
+
+    @keyframes subir {
+      from { transform: translateY(0) scale(1); opacity: 1; }
+      to { transform: translateY(-1200px) scale(0.3); opacity: 0; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="burbujas">
+    <div class="burbuja" style="left:10%; width:40px; height:40px; animation-delay:0s;"></div>
+    <div class="burbuja" style="left:30%; width:60px; height:60px; animation-delay:2s;"></div>
+    <div class="burbuja" style="left:50%; width:30px; height:30px; animation-delay:4s;"></div>
+    <div class="burbuja" style="left:70%; width:80px; height:80px; animation-delay:1s;"></div>
+    <div class="burbuja" style="left:90%; width:50px; height:50px; animation-delay:3s;"></div>
+  </div>
+
+  <header>
+    <h1>Bienvenid@ a mi bio</h1>
+    <p>Un pequeño rincón donde comparto mis aficiones, mis proyectos y mis primeros pasos en el mundo de la programación.  
+    La idea es ir agregando información y actualizaciones con el tiempo.</p>
+  </header>
+
+  <section>
+    <h2>Sobre mí</h2>
+    <p>Me llamo Ezequiel, soy de Argentina, Buenos Aires y me gusta aprender cosas nuevas, crear y mejorar con cada intento. Actualmente me considero muy afortunado con mi vida y siento que estoy rodeado de las personas correctas, al menos la mayoria y bueno esta página forma parte de mi trayecto para convertirme en desarrollador, y también un espacio donde puedo mostrar un poco de quién soy y lo que disfruto hacer.</p>
+  </section>
+
+  <section>
+    <h2>Mis aficiones favoritas 🎯</h2>
+    <ul>
+      <li>🎮 <strong>Videojuegos</strong>: Me encantan, podria pasar toda mi vida jugando, es lo que mas me entretiene y mucho mas si es con buena compania. mi juego favorito es <em>Kingdom Come: Deliverance</em> es una obra maestra del realismo, la adaptacion historica y todo el laburo que tiene ese juego atras es masivo, recomendaria a cualquiera con ganas de dsifrutar un rpg en solo jugarlo al menos una vez.  
+        <a href="https://store.steampowered.com/app/379430/Kingdom_Come_Deliverance/" target="_blank">Ver en Steam</a>
+      </li>
+      <li>☕ <strong>Tomar cafe</strong>: Algo simple, pero para mi tomar cafe es algo casi terapeutico, simplemente lo disfruto mucho, ya sea caliente, frio, es la mejor bebida despues del agua.</li>
+      <li>🏃 <strong>Ver deportes</strong>: De vez en cuando me gusta ver deportes como el Futbol, Basquet, tennis, volley, esos serian mis favortios y los que mas disfruto de ver.</li>
+      <li>🧘 <strong>Disfrutar el tiempo a solas</strong>, Disfruto mucho pasar tiempo a solas porque es el momento en el que mas tranquilidad mental uno tiene y a mi personalmente el momento en el que mas creatividad logro exprimir y hacer cosas como estas,aunquee también valoro  disfruto mucho compartir momentos con mi familia, mi pareja y mis amig@s.</li>
+      <li>🍿 <strong>Anime y Series</strong>: Las veo de forma ocasional, prefiero las series antes que las peliculas porque se pueden ver a su tiempo y no se vuelve tan pesado, mi serie animada favorita es <em>One Piece</em> por su sorpendente profundidad y personajes.  
+        <a href="https://www.crunchyroll.com/es/series/GRMG8ZQZR/one-piece" target="_blank">Ver en Crunchyroll</a>
+      </li>
+      <li>💻 <strong>Programación</strong>: últimamente me tiene muy enganchado este mundo. Me gusta entender cómo funcionan las cosas “por dentro” y crear algo desde cero.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Propósito de esta web 🧩</h2>
+    <p>Este sitio fue creado para practicar mis habilidades de programación, diseño web y aprender cómo funcionan las páginas desde adentro.  
+    Es un proyecto personal en constante mejora, así que si ves esto... estás viendo mi progreso 😄</p>
+    <a href="#top" class="btn">Volver arriba</a>
+  </section>
+
+  <footer>
+    <p>© 2025 Ezequiel | Proyecto personal hecho con Visual Studio Code</p>
+  </footer>
+</body>
+</html>
